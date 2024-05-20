@@ -3,3 +3,6 @@ The SD card might be pre-loaded with Raspberry PI OS. Note that Windows has trou
 
 # Case
 It is much easier to connect USB, HDMI, and power cables _after_ you put the Raspberry PI card into the case, if it comes with one.
+
+# Upgrades
+Doing a full-upgrade notes any dependency changes that have been made. 
