@@ -6,3 +6,6 @@ It is much easier to connect USB, HDMI, and power cables _after_ you put the Ras
 
 # Upgrades
 Doing a full-upgrade notes any dependency changes that have been made. 
+```bash
+sudo apt full-upgrade
+```
